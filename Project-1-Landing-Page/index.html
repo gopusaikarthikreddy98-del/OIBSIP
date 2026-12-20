@@ -1,20 +1,331 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Landing Page</title>
+    <meta name="description" content="Skills - Learn new skills and build your future with online courses.">
+
+    <title>Skills | Learn. Grow. Succeed.</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <h1>Welcome to My Landing Page</h1>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Skills<span>.</span></a>
 
-    <p>This is my first project for the Oasis Infobyte internship.</p>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-    <script src="script.js"></script>
+            <a href="#courses" class="nav-button">Get Started</a>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="tagline">WELCOME TO SKILLS</p>
+
+                <h1>
+                    Learn New Skills.
+                    <span>Build Your Future.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover new opportunities with Skills.
+                    Learn from experts, develop your knowledge,
+                    and achieve your career goals with our online
+                    learning platform.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#courses" class="primary-button">
+                        Explore Courses
+                    </a>
+
+                    <a href="#about" class="secondary-button">
+                        Learn More
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>100+</h3>
+                        <p>Online Courses</p>
+                    </div>
+
+                    <div>
+                        <h3>5K+</h3>
+                        <p>Happy Students</p>
+                    </div>
+
+                    <div>
+                        <h3>50+</h3>
+                        <p>Expert Mentors</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <div class="learning-card">
+                    <div class="card-icon">🎓</div>
+
+                    <h2>Start Learning Today!</h2>
+
+                    <p>
+                        Your journey towards success begins
+                        with one new skill.
+                    </p>
+
+                    <div class="progress-info">
+                        <span>Your Learning Journey</span>
+                        <span>75%</span>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+
+                    <div class="learning-footer">
+                        <span>📚 Learn Every Day</span>
+                        <span>⭐ Grow Every Day</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+
+            <div class="section-heading">
+                <p class="tagline">ABOUT US</p>
+                <h2>Education That Opens Doors</h2>
+                <p>
+                    We believe learning should be simple,
+                    accessible, and meaningful for everyone.
+                </p>
+            </div>
+
+            <div class="about-content">
+
+                <div class="about-box">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Learn Anywhere</h3>
+                    <p>
+                        Access learning opportunities from
+                        anywhere and learn at your own pace.
+                    </p>
+                </div>
+
+                <div class="about-box">
+                    <div class="feature-icon">👨‍🏫</div>
+                    <h3>Expert Guidance</h3>
+                    <p>
+                        Improve your knowledge with guidance
+                        from experienced instructors.
+                    </p>
+                </div>
+
+                <div class="about-box">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Career Growth</h3>
+                    <p>
+                        Develop useful skills and prepare
+                        yourself for future opportunities.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Courses Section -->
+        <section class="courses section" id="courses">
+
+            <div class="section-heading">
+                <p class="tagline">OUR COURSES</p>
+                <h2>Explore Popular Courses</h2>
+                <p>
+                    Choose a learning path and start
+                    developing your skills today.
+                </p>
+            </div>
+
+            <div class="course-container">
+
+                <div class="course-card">
+                    <div class="course-icon">💻</div>
+                    <p class="course-category">PROGRAMMING</p>
+                    <h3>Web Development</h3>
+                    <p>
+                        Learn HTML, CSS and web development
+                        fundamentals to build websites.
+                    </p>
+                    <a href="#contact">Explore Course →</a>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">📊</div>
+                    <p class="course-category">TECHNOLOGY</p>
+                    <h3>Data Science</h3>
+                    <p>
+                        Discover data analysis, visualization
+                        and the basics of working with data.
+                    </p>
+                    <a href="#contact">Explore Course →</a>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">🎨</div>
+                    <p class="course-category">CREATIVITY</p>
+                    <h3>UI/UX Design</h3>
+                    <p>
+                        Understand design principles and
+                        create attractive user experiences.
+                    </p>
+                    <a href="#contact">Explore Course →</a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Why Choose Us Section -->
+        <section class="why-us section">
+
+            <div class="why-content">
+                <p class="tagline">WHY CHOOSE SKILLS?</p>
+
+                <h2>Your Learning Journey Starts Here</h2>
+
+                <p>
+                    Skills helps learners build confidence
+                    through accessible learning resources,
+                    practical knowledge and continuous growth.
+                </p>
+
+                <ul>
+                    <li>✓ Flexible learning experience</li>
+                    <li>✓ Beginner-friendly courses</li>
+                    <li>✓ Learn at your own pace</li>
+                    <li>✓ Build knowledge for your future</li>
+                </ul>
+
+                <a href="#courses" class="primary-button">
+                    Start Exploring
+                </a>
+            </div>
+
+            <div class="why-card">
+                <div class="why-symbol">📖</div>
+                <h3>Knowledge is Power</h3>
+                <p>
+                    Every new skill takes you one step
+                    closer to your dreams.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section" id="testimonials">
+
+            <div class="section-heading">
+                <p class="tagline">STUDENT REVIEWS</p>
+                <h2>What Our Learners Say</h2>
+                <p>
+                    Learning experiences that inspire
+                    growth and confidence.
+                </p>
+            </div>
+
+            <div class="testimonial-container">
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "Skills made learning web development
+                        easy and enjoyable. I learned many
+                        useful concepts."
+                    </p>
+                    <h3>Rahul</h3>
+                    <span>Student</span>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "The learning experience is simple
+                        and helpful. It motivated me to
+                        explore new technologies."
+                    </p>
+                    <h3>Priya</h3>
+                    <span>Student</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <div class="footer-content">
+
+            <div class="footer-about">
+                <a href="#home" class="logo">Skills<span>.</span></a>
+
+                <p>
+                    Learn new skills, discover opportunities
+                    and build a brighter future with Skills.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#courses">Courses</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Contact Us</h3>
+                <a href="mailto:hello@example.com">
+                    hello@example.com
+                </a>
+                <a href="#contact">Instagram</a>
+                <a href="#contact">LinkedIn</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Skills. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
 </body>
-
 </html>
