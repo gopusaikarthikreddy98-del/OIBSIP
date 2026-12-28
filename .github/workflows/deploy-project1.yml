@@ -1,5 +1,5 @@
 
-name: Deploy Project 1
+name: Deploy OIBSIP Projects
 
 on:
   push:
@@ -7,6 +7,7 @@ on:
       - main
     paths:
       - 'Project-1-Landing-Page/**'
+      - 'Project-2-Personal-Portfolio/**'
       - '.github/workflows/deploy-project1.yml'
   workflow_dispatch:
 
@@ -33,10 +34,16 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Prepare both projects
+        run: |
+          mkdir -p public
+          cp -r Project-1-Landing-Page public/
+          cp -r Project-2-Personal-Portfolio public/
+
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: Project-1-Landing-Page
+          path: public
 
       - name: Deploy website
         id: deployment
