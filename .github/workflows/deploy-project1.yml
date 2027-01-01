@@ -8,7 +8,8 @@ on:
     paths:
       - 'Project-1-Landing-Page/**'
       - 'Project-2-Personal-Portfolio/**'
-      - '.github/workflows/deploy-project1.yml'
+      - 'Project-3-Temperature-Converter/**'
+      - '.github/workflows/deploy-project.yml'
   workflow_dispatch:
 
 permissions:
@@ -34,11 +35,12 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
-      - name: Prepare both projects
+      - name: Prepare all projects
         run: |
           mkdir -p public
           cp -r Project-1-Landing-Page public/
           cp -r Project-2-Personal-Portfolio public/
+          cp -r Project-3-Temperature-Converter public/
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
